@@ -6,14 +6,13 @@ Postgres is the record. Redis caches eligibility responses and quote bodies only
 
 ## Run
 
+For now this repository starts the wallet UI:
+
 ```bash
-pnpm install
-pnpm generate
-pnpm build
-pnpm test
-pnpm test:fixtures
-docker compose up --build
+./start.sh ui
 ```
+
+`./start.sh` and `./start.sh all` start every component that is in the repo. Today that is only the UI, at http://127.0.0.1:5173. The API and worker can be added to the same script later.
 
 The bank embed is at http://localhost:5173. The API is at http://localhost:3000. MinIO console is at http://localhost:9001.
 
