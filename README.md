@@ -14,7 +14,7 @@ For now this repository starts the wallet UI:
 
 `./start.sh` and `./start.sh all` start every component that is in the repo. Today that is only the UI, at http://127.0.0.1:5173. Start the API with `./start.sh api`. The worker can be added to the same script later.
 
-The bank embed is at http://localhost:5173. The API is at http://localhost:3000 and has no endpoints yet. MinIO console is at http://localhost:9001.
+The bank embed is at http://localhost:5173. The API is at http://localhost:3000 and has no endpoints yet. The OpenAPI contract is `apps/api/openapi.yaml`. MinIO console is at http://localhost:9001.
 
 `ada` passes the mock bank check. A customer id that starts with `denied-` does not, and no wallet set is stored.
 

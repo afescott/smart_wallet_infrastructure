@@ -1,0 +1,9 @@
+openapi: 3.1.0
+info:
+  title: Mammoth Wallet API
+  version: 0.1.0
+  description: Base contract for the Base wallet slice. Paths are added later.
+servers:
+  - url: http://127.0.0.1:3000
+    description: Local Axum API
+paths: {}
